@@ -1,10 +1,10 @@
 cask "harmoniccompressor" do
-  version "1.5.3"
-  sha256 "71c24cf3e0a10f4c04a20298af0ca3faa3a19f740de8fb9407c94fb97cf925cd"
-  url "https://github.com/MistaMin/HarmonicCompressor/releases/download/v1.5.3/Harmonic-Compressor-1.5.3-macos.pkg"
+  version "1.6.0"
+  sha256 "0e93d8422c42b8d2a03c17dd7c61738aa78faa7992685ef443907fc6aac966d6"
+  url "https://github.com/MistaMin/HarmonicCompressor/releases/download/v1.6.0/Harmonic-Compressor-1.6.0-macos.pkg"
   name "HarmonicCompressor"
   desc "Free audio plugin"
   homepage "https://github.com/MistaMin/HarmonicCompressor"
   depends_on :macos
-  pkg "Harmonic-Compressor-1.5.3-macos.pkg"
+  pkg "Harmonic-Compressor-1.6.0-macos.pkg"
 end
