@@ -1,7 +1,7 @@
 cask "intersect" do
-  version "0.20.1"
-  sha256 "fcb7cec6746e30ad34ab8d8693abf22406d00b3ff5dbdcc2b21b123af14f7973"
-  url "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.1/INTERSECT-v0.20.1-macOS-arm64.zip"
+  version "0.20.2"
+  sha256 "9993590bae9da06d2631889ac3c151679d28e2dac215a81cde4d9b53100a76b6"
+  url "https://github.com/tucktuckg00se/INTERSECT/releases/download/v0.20.2/INTERSECT-v0.20.2-macOS-arm64.zip"
   name "INTERSECT"
   desc "Free audio plugin"
   homepage "https://github.com/tucktuckg00se/INTERSECT"
