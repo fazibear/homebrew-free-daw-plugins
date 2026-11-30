@@ -1,7 +1,7 @@
 cask "ludensscope" do
-  version "1.3.4"
-  sha256 "08763a7e95e50948388d10f161eff15a93b6b56c98b24bb7030aaf0ef677433e"
-  url "https://github.com/ltillegal/ludensscope/releases/download/v1.3.4/LudensScope-macos.pkg"
+  version "1.3.8"
+  sha256 "aa43ccb8065cee36d01e67b074b07ba5a23dec6aa8064aaa5ff63ede9035342a"
+  url "https://github.com/ltillegal/ludensscope/releases/download/v1.3.8/LudensScope-macos.pkg"
   name "ludensscope"
   desc "Free audio plugin"
   homepage "https://github.com/ltillegal/ludensscope"
