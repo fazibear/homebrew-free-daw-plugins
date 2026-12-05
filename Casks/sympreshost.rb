@@ -1,10 +1,10 @@
 cask "sympreshost" do
-  version "11.4.8-PianoToLife"
-  sha256 "1ff5a5a93fc5310e030f9fc4cb0078e86bb6b28a0b216e8c6fe6bca8f72ba896"
-  url "https://github.com/owfrappier/PianoToLife/releases/download/v11.4.8-PianoToLife/PianoToLife-11.4.8-macOS-AppleSilicon.pkg"
+  version "11.5.2-PianoToLife"
+  sha256 "11e8ad70d3f6df2a5b829cd0a0945590468a4d8d455c642e60303da31e87cbb7"
+  url "https://github.com/owfrappier/PianoToLife/releases/download/v11.5.2-PianoToLife/PianoToLife-11.5.2-macOS-AppleSilicon.pkg"
   name "SympResHost"
   desc "Free audio plugin"
   homepage "https://github.com/owfrappier/SympResHost"
   depends_on :macos
-  pkg "PianoToLife-11.4.8-macOS-AppleSilicon.pkg"
+  pkg "PianoToLife-11.5.2-macOS-AppleSilicon.pkg"
 end
