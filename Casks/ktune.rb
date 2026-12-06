@@ -1,7 +1,7 @@
 cask "ktune" do
-  version "1.11.0"
-  sha256 "4ffd2f7f1ebb1d20473d93fcba4056019056fca19a48bd50df72fdbf9316b66e"
-  url "https://github.com/KTune-Labs/KTune-Release/releases/download/v1.11.0/KTune-Studio-v1.11.0-macOS.dmg"
+  version "1.12.1"
+  sha256 "77574e6c61df1c64607d9b6763fcc23577aee9a40de290b7cdb5c035cb5d8776"
+  url "https://github.com/KTune-Labs/KTune-Release/releases/download/v1.12.1/KTune-Studio-v1.12.1-macOS.dmg"
   name "KTune-Release"
   desc "Free audio plugin"
   homepage "https://github.com/KTune-Labs/KTune-Release"
