@@ -1,7 +1,7 @@
 cask "omniharp" do
-  version "0.1.0"
-  sha256 "79530556a08caf7c293fe5f06c470b74658c4967432807e0eae5c6f63df2d7bf"
-  url "https://github.com/mard4/omniharp-releases/releases/download/v0.1.0/OmniHarp-macOS.zip"
+  version "0.2.0"
+  sha256 "3a7240e1da7fbedf9dca5362b97b8eb77675be94e0f4862d2fe9146e4560b452"
+  url "https://github.com/mard4/omniharp-releases/releases/download/v0.2.0/OmniHarp-macOS.zip"
   name "omniharp-releases"
   desc "Free audio plugin"
   homepage "https://github.com/mard4/omniharp-releases"
