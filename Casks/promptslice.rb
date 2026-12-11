@@ -1,7 +1,7 @@
 cask "promptslice" do
-  version "0.1.0"
-  sha256 "036dc78ab1184b91615e6df2e4efde16706df1f4ca877042d01c9cbe63730fb7"
-  url "https://github.com/vasylNaumenko/promptslice/releases/download/v0.1.0/PromptSlice-v0.1.0-macOS.zip"
+  version "0.2.0"
+  sha256 "0498e18024d122f223f3589f76377a77a11c37b09b588298a3d7dfc5bd4a40ac"
+  url "https://github.com/vasylNaumenko/promptslice/releases/download/v0.2.0/PromptSlice-v0.2.0-macOS.zip"
   name "promptslice"
   desc "Free audio plugin"
   homepage "https://github.com/vasylNaumenko/promptslice"
