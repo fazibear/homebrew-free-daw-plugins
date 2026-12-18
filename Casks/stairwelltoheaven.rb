@@ -1,7 +1,7 @@
 cask "stairwelltoheaven" do
-  version "0.1.0"
-  sha256 "5e0dd84e9328a7949d544acf5280b936676d37cd4dc7d06c7c4400ca96565d5f"
-  url "https://github.com/odoare/StairwellToHeaven/releases/download/v0.1.0/StairwellToHeaven-macOS-universal.zip"
+  version "0.1.2"
+  sha256 "53c8e38d924132985e3b1e53c519aaad5492060f1b5c9cf70ba009d10f0e9341"
+  url "https://github.com/odoare/StairwellToHeaven/releases/download/v0.1.2/StairwellToHeaven-macOS-universal.zip"
   name "StairwellToHeaven"
   desc "Free audio plugin"
   homepage "https://github.com/odoare/StairwellToHeaven"
