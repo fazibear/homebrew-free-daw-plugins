@@ -1,7 +1,7 @@
 cask "plectrify" do
-  version "0.1.8"
-  sha256 "2d517b2225b57cd375aa4e7545861b60eafc03d97546dcf1dcc59d908f2a80f3"
-  url "https://github.com/patrickiel/plectrify/releases/download/v0.1.8/Plectrify-macos-arm64.pkg"
+  version "0.1.16"
+  sha256 "97b1fdcd701451d13b289e2f035af9f2439e3e8b700d2b0038e027591223eb09"
+  url "https://github.com/60cycle/plectrify/releases/download/v0.1.16/Plectrify-macos-arm64.pkg"
   name "plectrify"
   desc "Free audio plugin"
   homepage "https://github.com/patrickiel/plectrify"
