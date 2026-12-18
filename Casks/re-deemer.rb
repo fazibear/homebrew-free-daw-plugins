@@ -1,7 +1,7 @@
 cask "re-deemer" do
-  version "1.1.4"
-  sha256 "5ed34a537dbb9f0d4497747bfeffa8235aa14c8cd11ff7add71f13e499511240"
-  url "https://github.com/naturarum/re-deemer/releases/download/v1.1.4/RE-DEEMER-1.1.4-macos.zip"
+  version "1.2.0"
+  sha256 "f9cf0182bdb9df87389e6bf4c1a6aa9a260d8f268d3350527c6c1a9ddca302f8"
+  url "https://github.com/naturarum/re-deemer/releases/download/v1.2.0/RE-DEEMER-1.2.0-macos.zip"
   name "re-deemer"
   desc "Free audio plugin"
   homepage "https://github.com/naturarum/re-deemer"
