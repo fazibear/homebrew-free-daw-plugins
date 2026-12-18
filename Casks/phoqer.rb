@@ -1,7 +1,7 @@
 cask "phoqer" do
-  version "1.1.1"
-  sha256 "bfe21e9cb05a3538d2e5325d92a6ee5a9a03ebf890f8d8b88e30b3e257f22db0"
-  url "https://github.com/lew0nn/phoqer/releases/download/v1.1.1/PHOQER-1.1.1-macOS.dmg"
+  version "1.1.3"
+  sha256 "093b6be5f863b1acae38332b8828621408451b791281ac8d2453aaa4e75abf2f"
+  url "https://github.com/lew0nn/phoqer/releases/download/v1.1.3/PHOQER-1.1.3-macOS.dmg"
   name "phoqer"
   desc "Free audio plugin"
   homepage "https://github.com/lew0nn/phoqer"
