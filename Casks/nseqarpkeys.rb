@@ -1,7 +1,7 @@
 cask "nseqarpkeys" do
-  version "1.6.0"
-  sha256 "c52d8a1d89caab234cb5cb2868f2680e9eff2b6f56b5fc84c8ebd45ea07cd72d"
-  url "https://github.com/ncg777/NSeqArpKeys/releases/download/v1.6.0/NSeqArpKeys-1.6.0-macos-universal.zip"
+  version "1.6.1"
+  sha256 "d0d795b1af17618b7f95e617d23558f31c31b9d236af81bada876ce91191658a"
+  url "https://github.com/ncg777/NSeqArpKeys/releases/download/v1.6.1/NSeqArpKeys-1.6.1-macos-universal.zip"
   name "NSeqArpKeys"
   desc "Free audio plugin"
   homepage "https://github.com/ncg777/NSeqArpKeys"
