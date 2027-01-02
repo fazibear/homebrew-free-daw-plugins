@@ -1,7 +1,7 @@
 cask "alan-m-openvstmanager" do
-  version "1.2.1"
-  sha256 "73de2329e37a991ca793207fc67451ab5d344b2f0a062740421e725509acb094"
-  url "https://github.com/alanmarcero/alan-m-OpenVSTManager/releases/download/v1.2.1/OpenVSTManager-1.2.1-mac-arm64.dmg"
+  version "1.11.5"
+  sha256 "d95a72c205f2576bdbb65c477c47c1fdea6291ae581779a4c935025e8dfc99e0"
+  url "https://github.com/alanmarcero/alan-m-OpenVSTManager/releases/download/v1.11.5/OpenVSTManager-1.11.5-mac-arm64.dmg"
   name "alan-m-OpenVSTManager"
   desc "Free audio plugin"
   homepage "https://github.com/alanmarcero/alan-m-OpenVSTManager"
