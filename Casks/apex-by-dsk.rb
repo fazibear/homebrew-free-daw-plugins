@@ -1,7 +1,7 @@
 cask "apex-by-dsk" do
-  version "1.0.0"
-  sha256 "211e5250e0c85a1bb57951c382facdf753866893319325976ccc86c448ee59fc"
-  url "https://github.com/dskmusic/apex-by-dsk/releases/download/v1.0.0/Apex-by-DSK-macos-universal-au.zip"
+  version "1.0.1"
+  sha256 "92ce2946819fecab6dc93d3b4576299fcbf4d79fd4185106bd4c7cf269a0f27c"
+  url "https://github.com/dskmusic/apex-by-dsk/releases/download/v1.0.1/Apex-by-DSK-macos-universal-au.zip"
   name "apex-by-dsk"
   desc "Free audio plugin"
   homepage "https://github.com/dskmusic/apex-by-dsk"
