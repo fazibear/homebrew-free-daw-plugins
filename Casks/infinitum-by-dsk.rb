@@ -1,7 +1,7 @@
 cask "infinitum-by-dsk" do
-  version "1.1.0"
-  sha256 "3caf43443fe96690a56e751f908303f2aa0ebea45cf5fabd8623d4b4200f1dca"
-  url "https://github.com/dskmusic/infinitum-by-dsk/releases/download/v1.1.0/Infinitum-by-DSK-macos-universal-au.zip"
+  version "1.2.1"
+  sha256 "ee216b3e9cbe8015604338c86d3d49eef28a391062d6dea8f2554726e09f13ff"
+  url "https://github.com/dskmusic/infinitum-by-dsk/releases/download/v1.2.1/Infinitum-by-DSK-macos-universal-au.zip"
   name "infinitum-by-dsk"
   desc "Free audio plugin"
   homepage "https://github.com/dskmusic/infinitum-by-dsk"
