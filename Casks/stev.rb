@@ -1,7 +1,7 @@
 cask "stev" do
-  version "0.18.0"
-  sha256 "8ee7451be5c192add1610a80e7989d29e72d180b55618efe56e6fad431ba158a"
-  url "https://github.com/stevmidi/stev/releases/download/v0.18.0/Stev-0.18.0-macos-universal.zip"
+  version "0.25.2"
+  sha256 "909f509adfce7a356587763b32b856c89e564f5a9d36d5ca6690b8794903b541"
+  url "https://github.com/stevmidi/stev/releases/download/v0.25.2/Stev-0.25.2-macos-universal.zip"
   name "stev"
   desc "Free audio plugin"
   homepage "https://github.com/stevmidi/stev"
