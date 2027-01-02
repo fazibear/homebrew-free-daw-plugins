@@ -1,7 +1,7 @@
 cask "memoria-by-dsk" do
-  version "1.1.0"
-  sha256 "fbb32fe1af35a12e4b315e370204b5878ba74ccac1be3c5d89b58074f448528f"
-  url "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.0/Memoria-by-DSK-macos-universal-au.zip"
+  version "1.1.1"
+  sha256 "b5355e0607dc9c0da0bc4e883ec5014ea22c21f49d93aa71dc065e1bd913b499"
+  url "https://github.com/dskmusic/memoria-by-dsk/releases/download/v1.1.1/Memoria-by-DSK-macos-universal-au.zip"
   name "memoria-by-dsk"
   desc "Free audio plugin"
   homepage "https://github.com/dskmusic/memoria-by-dsk"
