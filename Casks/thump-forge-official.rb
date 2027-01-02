@@ -1,7 +1,7 @@
 cask "thump-forge-official" do
-  version "0.1.4"
-  sha256 "e03c336931023fd2c9452f6b053da888f574970ee9e1178d0c9aac35938a5779"
-  url "https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-macos-universal.dmg"
+  version "0.1.15"
+  sha256 "648c0661f9fd9d8ab651473f107d8885e151d200a5492f97b76f4a11134bc49f"
+  url "https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.15/thump-forge-0.1.15-macos-universal.dmg"
   name "thump-forge-official"
   desc "Free audio plugin"
   homepage "https://github.com/hannes-wan/thump-forge-official"
