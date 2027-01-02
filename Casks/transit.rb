@@ -1,7 +1,7 @@
 cask "transit" do
-  version "0.7.6"
-  sha256 "162df8f6dda8c3ed94fc0401d61225a0e2089bf7827faf279fdce3ddef16d20d"
-  url "https://github.com/transit-audio/transit/releases/download/v0.7.6/transit-v0.7.6-macos-arm64.dmg"
+  version "0.8.1"
+  sha256 "8239bbc4c4bb66085d327e4f8fcf3e1f452722d417d2c0c3f2ffdabecf948f3f"
+  url "https://github.com/transit-audio/transit/releases/download/v0.8.1/transit-v0.8.1-macos-arm64.dmg"
   name "transit"
   desc "Free audio plugin"
   homepage "https://github.com/transit-audio/transit"
