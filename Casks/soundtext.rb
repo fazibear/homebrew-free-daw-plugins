@@ -1,7 +1,7 @@
 cask "soundtext" do
-  version "1.24.0"
-  sha256 "8a3a7e367677d7f180765eddb5801cc8ccab61996d279170233f2e8046565ed7"
-  url "https://github.com/openssound/soundtext/releases/download/v1.24.0/SoundText-macos-arm64-v1.24.0.dmg"
+  version "1.27.17"
+  sha256 "1d7b61ae750c1e753b3adc02138f057116c4f78a9c325a06220eb99479ca387a"
+  url "https://github.com/openssound/soundtext/releases/download/v1.27.17/SoundText-macos-arm64-v1.27.17.dmg"
   name "soundtext"
   desc "Free audio plugin"
   homepage "https://github.com/openssound/soundtext"
