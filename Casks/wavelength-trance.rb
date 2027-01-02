@@ -1,7 +1,7 @@
 cask "wavelength-trance" do
-  version "0.1.0"
-  sha256 "8a9748e6b3a43694236ea0a0dee32747defa558b1ce1d97197a8b9b8114a2ecd"
-  url "https://github.com/austinginder/wavelength-trance/releases/download/v0.1.0/wavelength-trance-macos.zip"
+  version "0.1.3"
+  sha256 "a057508433e1aab069b9b2c7cef1ad9e156732c6a0cb3821d62dbd84b493a17d"
+  url "https://github.com/austinginder/wavelength-trance/releases/download/v0.1.3/wavelength-trance-macos.zip"
   name "wavelength-trance"
   desc "Free audio plugin"
   homepage "https://github.com/austinginder/wavelength-trance"
